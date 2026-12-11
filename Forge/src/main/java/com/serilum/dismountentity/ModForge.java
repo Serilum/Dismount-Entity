@@ -1,7 +1,7 @@
 package com.serilum.dismountentity;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.dismountentity.forge.config.IntegrateForgeConfig;
 import com.serilum.dismountentity.forge.events.ForgeDismountEvent;
 import com.serilum.dismountentity.util.Reference;

@@ -1,7 +1,7 @@
 package com.serilum.dismountentity;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.dismountentity.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.dismountentity.neoforge.events.NeoForgeDismountEvent;
 import com.serilum.dismountentity.util.Reference;
