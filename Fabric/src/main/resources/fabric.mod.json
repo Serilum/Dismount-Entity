@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "dismountentity",
-  "version": "3.8",
+  "version": "3.9",
 
   "name": "Dismount Entity",
   "description": "Allows players to dismount/remove/exit entities/mobs from mounted entities.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.1",
     "java": ">=25",
-    "collective": ">=8.67"
+    "collective": ">=8.96"
   },
 
   "custom": {
@@ -41,7 +41,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
